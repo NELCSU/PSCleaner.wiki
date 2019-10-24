@@ -1,4 +1,4 @@
-# Entities
+# Managing entities
 
 Entities determine what text is selected and labelled within a larger body of text. PSCleaner comes with some pre-defined entities and you can create your own.
 
