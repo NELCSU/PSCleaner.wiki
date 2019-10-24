@@ -5,3 +5,4 @@
 2. Main screen
 3. Managing entities
 4. Managing training data
+5. Settings
