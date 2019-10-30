@@ -21,3 +21,7 @@ Depending on the size of the current file under processing, this may take some t
 To resume, click Start. When completed, the amended CSV files can be viewed by clicking on the Completed badge.
 
 ![processing complete](https://github.com/NELCSU/PSCleaner/blob/master/docs/images/v035-main-screen-completed.png)
+
+An information message appears if you attempt to run the software without any files in the queue folder.
+
+![missing files message](https://github.com/NELCSU/PSCleaner/blob/master/docs/images/v035-main-screen-no-files.png)
