@@ -10,12 +10,14 @@ Click Start to begin processing the files.
 
 ![file processing](https://github.com/NELCSU/PSCleaner/blob/master/docs/images/v035-main-screen-processing.png)
 
-This process can be halted. The software will wait for existing processing to complete.
+This process can be halted. Click Stop to halt the processing queue.
 
 ![processing stopping](https://github.com/NELCSU/PSCleaner/blob/master/docs/images/v035-main-screen-stopping-processing.png)
 
+Depending on the size of the current file under processing, this may take some time to complete.
+
 ![processing halted](https://github.com/NELCSU/PSCleaner/blob/master/docs/images/v035-main-screen-stopped-processing.png)
 
-When completed, the amended CSV files can be viewed by clicking on the Completed badge.
+To resume, click Start. When completed, the amended CSV files can be viewed by clicking on the Completed badge.
 
 ![processing complete](https://github.com/NELCSU/PSCleaner/blob/master/docs/images/v035-main-screen-completed.png)
