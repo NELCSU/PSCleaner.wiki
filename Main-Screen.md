@@ -6,11 +6,11 @@ To begin processing files, move CSV files into the Queued folder.
 
 ![main screen](https://github.com/NELCSU/PSCleaner/blob/master/docs/images/v035-main-screen.png)
 
-Click Start to begin processing the files. 
+Click **Start** to begin processing the files. 
 
 ![file processing](https://github.com/NELCSU/PSCleaner/blob/master/docs/images/v035-main-screen-processing.png)
 
-This process can be halted. Click Stop to halt the processing queue.
+This process can be halted. Click **Stop** to halt the processing queue.
 
 ![processing stopping](https://github.com/NELCSU/PSCleaner/blob/master/docs/images/v035-main-screen-stopping-processing.png)
 
@@ -18,7 +18,7 @@ Depending on the size of the current file under processing, this may take some t
 
 ![processing halted](https://github.com/NELCSU/PSCleaner/blob/master/docs/images/v035-main-screen-stopped-processing.png)
 
-To resume, click Start. When completed, the amended CSV files can be viewed by clicking on the Completed badge.
+To resume, click **Start**. When completed, the amended CSV files can be viewed by clicking on the Completed badge.
 
 ![processing complete](https://github.com/NELCSU/PSCleaner/blob/master/docs/images/v035-main-screen-completed.png)
 
