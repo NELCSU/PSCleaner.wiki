@@ -6,7 +6,7 @@ The main screen provides an overview of the CSV file processing feature in PSCle
 
 ![main screen no template](https://github.com/NELCSU/PSCleaner/blob/master/docs/images/v037-main-screen-no-files.png)
 
-Before processing any CSV files, you will need to define a processing template. This template defines what sequence of columns to expect in each CSV file, and which columns to ignore when de-identifying text. For things to work correctly, run the same type of files through the system at a given time using the correct template.
+Before processing any CSV files, you will need to [define a processing template](https://github.com/NELCSU/PSCleaner/wiki/Templates). This template defines what sequence of columns to expect in each CSV file, and which columns to ignore when de-identifying text. For things to work correctly, run the same type of files through the system at a given time using the correct template.
 
 ![main screen with template](https://github.com/NELCSU/PSCleaner/blob/master/docs/images/v037-main-screen-no-files-with-template.png)
 
