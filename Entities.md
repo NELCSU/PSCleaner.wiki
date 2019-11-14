@@ -4,4 +4,4 @@ Entities determine what text is selected and labelled within a larger body of te
 
 View when editing an entity.
 
-![edit entity](https://github.com/NELCSU/PSCleaner/blob/master/docs/images/v040-entities.png)
+![edit entity](https://github.com/NELCSU/PSCleaner/blob/master/docs/images/v04-entities.png)
