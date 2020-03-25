@@ -8,9 +8,6 @@ How to install the software.
 * [Main Screen](https://github.com/NELCSU/PSCleaner/wiki/Main-Screen)\
 Learn more about processing CSV files.
 
-* [Entities](https://github.com/NELCSU/PSCleaner/wiki/Entities)\
-Manage and create new entities.
-
 * [Templates](https://github.com/NELCSU/PSCleaner/wiki/Templates)\
 Manage and create new templates.
 
