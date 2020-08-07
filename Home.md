@@ -9,7 +9,7 @@ How to install the software.
 Learn more about processing CSV files.
 
 * [Templates](https://github.com/NELCSU/PSCleaner/wiki/Templates)\
-Manage and create new templates.
+Manage and create new file processing templates.
 
 * [Settings](https://github.com/NELCSU/PSCleaner/wiki/Settings)\
-Miscellaneous software settings.
+Settings relating to working folders.
