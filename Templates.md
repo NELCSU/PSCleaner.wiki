@@ -2,10 +2,11 @@
 
 ![new template](https://github.com/NELCSU/PSCleaner/blob/master/docs/images/v037-template-screen-new.png)
 
-Templates define the structure of a CSV file with headers. 
-*A future version of the software will support CSV files without a header row.*
+Templates define the structure of a CSV file.
 
-To create a new template, choose **Create a new template**.
+To create a new template, either 
+1. Select **Create a new template** (first choice in list) or 
+2. Drag and drop the data file directly on top of this list. Using this feature the system detects column headings allowing you to skip steps 1 and 2 below.
 
 ![create new template](https://github.com/NELCSU/PSCleaner/blob/master/docs/images/v037-template-screen-new-edit.png)
 
