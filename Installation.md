@@ -4,6 +4,7 @@ The latest version can be found under [Releases](https://github.com/NELCSU/PSCle
 
 Expand the **Assets** section to view the setup files published with the latest release.
 
-Download the setup file and run. Please select either the 32-bit or 64-bit in line with the architecture of you PC's operating system.
+* The setup file (.EXE) allows automatic updates and is installed on a per user basis. If you have the ability to install software on your computer, install this version as it will always receive the latest version.
+* The setup file (.MSI) is useful for corporate environments where software is managed centrally.
 
-It should take no more than a few minutes. Once installed, the software will automatically open and a shortcut will be placed on the Desktop.
+Setup should take no more than a few minutes. Once installed, the software will automatically open and a shortcut will be placed on the Desktop.
